@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>mcncc</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <style>
+    :root {
+        color-scheme: light dark;
+        --bg-color: #f5f5f5;
+        --text-color: #111111;
+    }
+
+    @media (prefers-color-scheme: dark) {
+        :root {
+            --bg-color: #050509;
+            --text-color: #f5f5f5;
+        }
+    }
+
+    html, body {
+        margin: 0;
+        padding: 0;
+        height: 100%;
+        background-color: var(--bg-color);
+        color: var(--text-color);
+        font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+
+    .container {
+        min-height: 100vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+    }
+
+    .text-main {
+        font-size: 1.6rem;
+        letter-spacing: 0.03em;
+        margin-bottom: 0.4rem;
+        text-align: left;
+    }
+    
+    .text-main p {
+        margin: 0;
+    }
+
+    .text-sub {
+        font-size: 0.9rem;
+        opacity: 0.6;
+        margin-top: 6rem;
+        display: none;
+    }
+  </style>
+</head>
+<body>
+    <div class="container">
+        <div>
+            <div class="text-main">
+                <p>user: <code>root </code></p>
+                <p>pass: <code>mcncc.com</code></p>
+            </div>
+            <div class="text-sub">2006–2014, never forget.</div>
+        </div>
+    </div>
+</body>
+</html>
